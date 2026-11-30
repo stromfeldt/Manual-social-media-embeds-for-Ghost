@@ -1,40 +1,33 @@
-<figure>
-	<div class="msme-block">
-		<blockquote class="msme-blockquote">
-			<a href="**MSME_URL**" style="text-decoration: none">
-				<div class="msme-content-border">
-					<div class="msme-content">
-						**MSME_ICON(S)**
-						<header class="msme-header" style="display: none">
-							<div class="msme-header-avatar-image">
-								<img src="**AVATAR_URL**" alt="Profile picture" class="msme-avatar" loading="lazy">
-							</div>
-							<div class="msme-header-content">
-								<div class="msme-username">**USERNAME**</div>
-								<div class="msme-handle">**HANDLE**</div>
-							</div>
-						</header>
-						<div class="msme-text" style="color: #000">
-							<p>**TEXT**</p>
-						</div>
-						<span class="msme-email-username-and-handle">
-							<span style="color: #000">—</span>
-							<span style="color: #000">**USERNAME FOR EMAILS**</span>
-							<span style="color: #000">(**HANDLE FOR EMAILS**)</span>
-							<a href="**MSME_URL**" class="msme-url-for-emails">
-								<span style="text-decoration: underline">DD MMM 20YY<!--HARD-CODED FOR EMAILS – PARENT POST--></span>
-							</a>
-						</span>
-						<div class="quote-post quote-post-with-video" style="margin-left: 40px">
-							<div class="quote-post-avatar-username-handle-datetime" style="display: none">
-								<img src="**QUOTE_POST_AVATAR_URL**" alt="Profile picture" class="msme-avatar">
-								<span class="msme-username">**QUOTE POST USERNAME**</span>
-								<span class="msme-handle quote-post-handle">**QUOTE POST HANDLE**</span>
-								<time datetime="20YY-MM-DD HH:MM" class="quote-post-datetime">
-									<span class="msme-time" style="display: none"></span>
-									<span class="msme-date" style="text-decoration: underline"></span>
-								</time>
-							</div>
-							<div class="quote-post-text">
-								<p style="color: #000">**TEXT**</p>
-								<a class="msme-video-link">
+<figure class="msme-background **MSME_TYPE**-msme">
+  <div class="msme-card">
+    <a href="**MSME_URL**"></a>
+    <div class="msme-content">
+      <header class="msme-header">
+        <a href="**USER_URL**">
+          <img src="**AVATAR_IMAGE_URL**" alt="Profile picture" loading="lazy">
+          <div>
+            <span class="msme-username">**USERNAME**</span>
+            <span class="msme-handle">**HANDLE**</span>
+          </div>
+        </a>
+      </header>
+      <div class="msme-text">
+        <p>**TEXT**</p>
+      </div>
+      <div class="msme-quote-post">
+        <a href="**QUOTE_POST_URL**"></a>
+        <header class="msme-quote-post-header">
+          <a href="**QUOTE_POST_USER_URL**">
+            <img src="**QUOTE_POST_AVATAR_IMAGE_URL**" alt="Profile picture" loading="lazy">
+            <span class="msme-username">**QUOTE POST USERNAME**</span>
+            <span class="msme-handle">**QUOTE POST HANDLE**</span>
+          </a>
+          <time datetime="20YY-MM-DD HH:MM">
+            <span class="msme-time"></span>
+            <span class="msme-date"></span>
+          </time>
+        </header>
+        <div class="msme-quote-post-text">
+          <p>**TEXT**</p>
+        </div>
+        <div class="msme-video-container">

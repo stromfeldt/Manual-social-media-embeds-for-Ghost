@@ -1,59 +1,59 @@
-<figure>
-	<div class="msme-block">
-		<blockquote class="msme-blockquote">
-			<a href="**MSME_URL**" style="text-decoration: none">
-				<div class="msme-content-border">
-					<div class="msme-content">
-						**MSME_ICON(S)**
-						<header class="msme-header" style="display: none">
-							<div class="msme-header-avatar-image">
-								<img src="**AVATAR_URL**" alt="Profile picture" class="msme-avatar" loading="lazy">
-							</div>
-							<div class="msme-header-content">
-								<div class="msme-username">**USERNAME**</div>
-								<div class="msme-handle">**HANDLE**</div>
-							</div>
-						</header>
-						<div class="msme-text" style="color: #000">
-							<p>**TEXT**</p>
-						</div>
-						<span class="msme-email-username-and-handle">
-							<span style="color: #000">—</span>
-							<span style="color: #000">**USERNAME FOR EMAILS**</span>
-							<span style="color: #000">(**HANDLE FOR EMAILS**)</span>
-							<a href="**MSME_URL**" class="msme-url-for-emails">
-								<span style="text-decoration: underline">DD MMM 20YY<!--HARD-CODED FOR EMAILS – PARENT POST--></span>
-							</a>
-						</span>
-						<div class="quote-post" style="margin-left: 40px">
-							<div class="quote-post-avatar-username-handle-datetime" style="display: none">
-								<img src="**QUOTE_POST_AVATAR_URL**" alt="Profile picture" class="msme-avatar" loading="lazy">
-								<span class="msme-username">**QUOTE POST USERNAME**</span>
-								<span class="msme-handle quote-post-handle">**QUOTE POST HANDLE**</span>
-								<time datetime="20YY-MM-DD HH:MM" class="quote-post-datetime">
-									<span class="msme-time" style="display: none"></span>
-									<span class="msme-date" style="text-decoration: underline"></span>
-								</time>
-							</div>
-							<div class="quote-post-text" style="color: #000">
-								<p>**TEXT**</p>
-							</div>
-							<span class="msme-email-username-and-handle" style="color: #000">
-								<span>—</span>
-								<span>**QUOTE POST USERNAME FOR EMAILS**</span>
-								<span>(**QUOTE POST HANDLE FOR EMAILS**)</span>
-								<span>DD MMM 20YY<!--HARD-CODED FOR EMAILS – QUOTE POST--></span>
-							</span>
-						</div>
-						<time datetime="20YY-MM-DD HH:MM" class="footer-datetime">
-							<span class="msme-time" style="display: none"></span>
-							<span class="msme-date" style="text-decoration: underline">
-							</span>
-						</time>
-					</div>
-				</div>
-			</a>
-		</blockquote>
-	</div>
-	<figcaption></figcaption>
+<figure class="msme-background **MSME_TYPE**-msme">
+  <div class="msme-card">
+    <a href="**MSME_URL**"></a>
+    <div class="msme-content">
+      <header class="msme-header">
+        <a href="**USER_URL**">
+          <img src="**AVATAR_IMAGE_URL**" alt="Profile picture" loading="lazy">
+          <div>
+            <span class="msme-username">**USERNAME**</span>
+            <span class="msme-handle">**HANDLE**</span>
+          </div>
+        </a>
+      </header>
+      <div class="msme-text">
+        <p>**TEXT**</p>
+      </div>
+      <div class="msme-quote-post">
+        <a href="**QUOTE_POST_URL**"></a>
+        <header class="msme-quote-post-header">
+          <a href="**QUOTE_POST_USER_URL**">
+            <img src="**QUOTE_POST_AVATAR_IMAGE_URL**" alt="Profile picture" loading="lazy">
+            <span class="msme-username">**QUOTE POST USERNAME**</span>
+            <span class="msme-handle">**QUOTE POST HANDLE**</span>
+          </a>
+          <time datetime="20YY-MM-DD HH:MM">
+            <span class="msme-time"></span>
+            <span class="msme-date"></span>
+          </time>
+        </header>
+        <div class="msme-quote-post-text">
+          <p>**TEXT**</p>
+        </div>
+      </div>
+      <time datetime="20YY-MM-DD HH:MM" class="msme-datetime">
+        <span class="msme-time"></span>
+        <span class="msme-date"></span>
+      </time>
+      <a class="msme-social-toolbar">
+        <span class="msme-social-toolbar-comments">
+          <span class="msme-social-toolbar-comments-SVG"></span>
+          <span>**NUMBER**</span> <!-- NOT TELEGRAM -->
+        </span>
+        <span class="msme-social-toolbar-reposts">
+          <span class="msme-social-toolbar-reposts-SVG"></span>
+          <span>**NUMBER**</span> <!-- NOT REDDIT / INSTAGRAM / TELEGRAM -->
+        </span>
+        <span class="msme-social-toolbar-likes">
+          <span class="msme-social-toolbar-likes-SVG"></span>
+          <span>**NUMBER**</span>
+        </span>
+        <span class="msme-social-toolbar-extra">
+          <span class="msme-social-toolbar-extra-SVG"></span>
+          <span>**NUMBER**</span> <!-- ONLY THREADS / TELEGRAM -->
+        </span>
+      </a>
+    </div>
+  </div>
+  <figcaption></figcaption>
 </figure>

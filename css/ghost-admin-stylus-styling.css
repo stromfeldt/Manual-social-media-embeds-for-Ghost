@@ -1,0 +1,111 @@
+/* GHOST ADMIN OVERRIDES VIA STYLUS */
+
+:root .koenig-lexical {
+    --ghost-accent-color: var(--kg-accent-color);
+}
+.koenig-lexical {
+    .msme-header a,
+    .msme-quote-post-header a,
+    .msme-social-toolbar,
+    .msme-vertical-link a,
+    .msme-bookmark-link a {
+        text-decoration: none !important;
+    }
+    .msme-handle,
+    .msme-social-toolbar span,
+    .msme-repost-block,
+    .msme-vertical-link-website,
+    .msme-vertical-link-excerpt,
+    .msme-bookmark-link-website,
+    .msme-bookmark-link-excerpt {
+        color: var(--msme-text-grey) !important;
+    }
+    .show-more-msme-btn {
+        font-size: 17px;
+        margin-top: 4px;
+        color: var(--kg-accent-color);
+    }
+    .msme-quote-post-text .show-more-msme-btn {
+        font-size: 16px;
+    }
+    .msme-text p {
+        font-size: 17px;
+        line-height: 23px;
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+    .msme-text p:first-of-type {
+        margin-top: 12px;
+    }
+    .msme-text p:last-of-type {
+        margin-bottom: 0;
+    }
+    .msme-quote-post-text p {
+        font-size: 16px;
+        line-height: 22px;
+        margin-top: 0;
+        margin-bottom: 12px;
+    }
+    .msme-text p,
+    .msme-quote-post-text p {
+        font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Droid Sans, Helvetica Neue, sans-serif;
+    }
+    .msme-text p a,
+    .msme-quote-post-text p a {
+        font-weight: 400;
+        text-decoration: none !important;
+        color: var(--kg-accent-color);
+    }
+    .msme-card + .msme-card::before {
+        background-color: var(--msme-text-grey);
+    }
+    .msme-date::before {
+        font-size: 14px;
+        margin: 0;
+        content: "TIME · DATE";
+        color: var(--msme-text-grey);
+    }
+    .msme-quote-post .msme-date::before {
+        margin-left: 6px;
+        content: "· DATE";
+    }
+    .msme-card + figcaption {
+        font-size: 14px;
+        margin-top: 4px;
+        text-align: center;
+        color: var(--msme-text-grey);
+    }
+    .msme-vertical-link p,
+    .msme-bookmark-link p {
+        margin: 0;
+        font-size: 16px;
+        line-height: 22px;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Droid Sans, Helvetica Neue, sans-serif;
+    }
+    .msme-vertical-link-title,
+    .msme-bookmark-link-title {
+        font-weight: 700;
+    }
+}
+:root.dark .koenig-lexical {
+    .msme-handle,
+    .msme-social-toolbar span,
+    .msme-repost-block,
+    .msme-vertical-link-website,
+    .msme-vertical-link-excerpt,
+    .msme-bookmark-link-website,
+    .msme-bookmark-link-excerpt,
+    .msme-date::before,
+    .msme-card + figcaption {
+        color: var(--msme-text-grey-darkmode) !important;
+    }
+    .msme-card + .msme-card::before {
+        background-color: var(--msme-text-grey-darkmode);
+    }
+}
+
+/* PASTE CONTENTS OF msmes-4-ghost.css (INCLUDING ANY CUSTOMISATIONS) BELOW, THEN COPY/PASTE ENTIRETY INTO STYLUS */
+
+/* IN STYLUS, SET http://localhost:2368/ghost/ AS THE VALUE FOR "URLs starting with" (FOR LOCAL DEVELOPMENT) AND ghost.io AS THE VALUE FOR "URLs on the domain" (FOR GHOST(PRO) USAGE) */
+
+/* DARK MODE STYLING MUST USE :root.dark TARGETING FOR COMPATIBILITY WITH GHOST ADMIN */
