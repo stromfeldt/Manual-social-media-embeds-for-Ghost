@@ -1,4 +1,4 @@
-/* GHOST ADMIN OVERRIDES VIA STYLUS */
+/* GHOST EDITOR OVERRIDES VIA STYLUS */
 
 :root .koenig-lexical {
     --ghost-accent-color: var(--kg-accent-color);
@@ -108,4 +108,4 @@
 
 /* IN STYLUS, SET http://localhost:2368/ghost/ AS THE VALUE FOR "URLs starting with" (FOR LOCAL DEVELOPMENT) AND ghost.io AS THE VALUE FOR "URLs on the domain" (FOR GHOST(PRO) USAGE) */
 
-/* DARK MODE STYLING MUST USE :root.dark TARGETING FOR COMPATIBILITY WITH GHOST ADMIN */
+/* DARK MODE STYLING MUST USE :root.dark TARGETING FOR COMPATIBILITY WITH GHOST EDITOR */
